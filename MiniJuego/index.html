@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Jueguito Pro </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/0a2b8c5410.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Corazones de fondo -->
+    <div class="fondo-corazones">
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></span>
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></i></span>
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></span>
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></i></span>
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></span>
+     </div>
+
+    <!-- Menú -->
+    <header>
+        <button id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <nav id="sidebar">
+        <h2>Menú</h2>
+        <a href="../index.html"> <i class="fa-solid fa-house" style="color: rgb(177, 151, 252);"></i> Inicio</a>
+        <a href="index.html"> <i class="fa-solid fa-gamepad" style="color: rgb(156, 132, 226);"></i> Minijuego</a>
+        <a href="../Rompecabezas/index.html"> <i class="fa-solid fa-puzzle-piece" style="color: rgb(177, 151, 252);"></i> Rompecabezas</a>
+        <a href="../Notitas/index.html"> <i class="fa-solid fa-note-sticky" style="color: rgb(156, 132, 226);"></i> Notitas</a>
+        <a href="../Carta/index.html"> <i class="fa-solid fa-book-open" style="color: rgb(177, 151, 252);"></i> Carta Final</a>
+    </nav>
+
+    <!-- Juego -->
+    <main class="game-container">
+
+        <!-- Tarjeta introductoria-->
+        <div class="card">
+            <h2> Jueguito para la mas pro </h2>
+            <p>
+                Un pequeñito jueguito. Por que se que eres una gamer total
+                aunque tu mayor vicio es Roblox mi jueguito es para ti la mas pro de pros del world. 
+            </p>
+        </div>
+
+        <!--GIF de inicio-->
+        <section class="Gif">
+            <img src="https://media.tenor.com/rRCSgVt0_-AAAAAi/hello-kitty.gif" alt="">
+        </section>
+
+        <div class="card-titulo">
+            <h1>Jueguito todo nuv</h1>
+        </div>
+
+        <p class="descripcion">
+            Un jueguito sencillito para ti mi niña... Te amo!
+        </p>
+
+        <!-- Puntaje -->
+        <div class="score-card">
+            <span>Puntos</span>
+            <h2 id="score"> 0 / 100</h2>
+        </div>
+
+        <!-- Mensajes -->
+        <div id="messageBox">
+            ¿Lista para jugar? 
+        </div>
+
+        <!-- Juego -->
+        <section id="gameArea">
+            <!-- Aquí aparecerán los corazones -->
+            <div id="basket">
+                <img src="img/cajita.png" alt="">
+            </div>
+        </section>
+
+        <!-- Botón -->
+        <button id="gameButton">
+            Comenzar
+        </button>
+
+    </main>
+
+    <script src="script.js"> </script>
+</body>
+</html>

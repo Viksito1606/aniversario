@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notitas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/0a2b8c5410.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Corazones de fondo -->
+    <div class="fondo-corazones">
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></span>
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></i></span>
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></span>
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></i></span>
+        <span><i class="fa-solid fa-heart" style="color: rgb(169, 144, 243);"></i></span>
+     </div>
+
+    <!-- Menú -->
+    <header>
+        <button id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <nav id="sidebar">
+        <h2>Menú</h2>
+        <a href="../index.html"> <i class="fa-solid fa-house" style="color: rgb(177, 151, 252);"></i> Inicio</a>
+        <a href="../MiniJuego/index.html"> <i class="fa-solid fa-gamepad" style="color: rgb(156, 132, 226);"></i> Minijuego</a>
+        <a href="../Rompecabezas/index.html"> <i class="fa-solid fa-puzzle-piece" style="color: rgb(177, 151, 252);"></i> Rompecabezas</a>
+        <a href="index.html"> <i class="fa-solid fa-note-sticky" style="color: rgb(156, 132, 226);"></i> Notitas</a>
+        <a href="../Carta/index.html"> <i class="fa-solid fa-book-open" style="color: rgb(177, 151, 252);"></i> Carta Final</a>
+    </nav>
+
+    <div class="contenedor">
+        <!-- Tarjeta introductoria-->
+        <div class="card">
+            <h2> Mi princesita </h2>
+            <p>
+                Aquí puede ser la sección donde más podrás venir, porque cada
+                palabra escrita o dicha en cada notita es para recordarte la
+                chica valiente, preciosa y muy fuerte que tu eres. Que recuerdes por medio 
+                de mis pensamientos la valiosa persona que tu eres. 
+            </p>
+        </div>
+
+        <!--GIF de inicio-->
+        <section class="Gif">
+            <img src="https://media.tenor.com/kSY7O7kbC2kAAAAi/milk-and-mocha-milk.gif" alt="">
+        </section>
+
+        <section class="notes-container">
+
+            <div class="note">
+                <img id="noteImage" src="src/notita1.png" alt="">
+                <p id="noteText">
+                    Presiona el botón para leer una notita...
+                </p>
+            </div>
+
+            <button id="newNote"><i class="fa-solid fa-hand-pointer" style="color: rgb(255, 255, 255);"></i></button>
+
+        </section>
+
+    </div>
+    
+    <script src="script.js"> </script>
+</body>
+</html>
